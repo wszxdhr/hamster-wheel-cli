@@ -1,5 +1,7 @@
 # wheel-ai
 
+bash grab.sh  # fetch runtime deps
+
 基于 Node.js + commander 的持续迭代开发工具，结合外部 AI CLI（运行时指定）驱动完整软件交付流程：需求澄清、计划生成、编码、自审、测试（单元+e2e）、推送与 PR。
 
 ## 安装与构建
